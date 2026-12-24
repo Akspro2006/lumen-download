@@ -4,11 +4,11 @@
 
 A gallery that understands your photos and keeps every one of them on your phone. Search in your own words, people and pets, albums that fill themselves, a photo and video editor. It has no internet permission at all.
 
-**[Download Lumen.apk](https://github.com/Akspro2006/lumen-download/releases/latest/download/Lumen.apk)** · about 1.4 GB · [what it can do](https://lumenphotos.pages.dev)
+**[Download Lumen.apk](https://github.com/Akspro2006/lumen-download/releases/latest/download/Lumen.apk)** · about 1.2 GB · [what it can do](https://lumenphotos.pages.dev)
 
 ## Installing
 
-1. Your phone needs Android 10 or newer, a 64-bit ARM processor (nearly every phone since 2017) and about 5 GB of free space while it installs: Android keeps the file several times until it is done. Afterwards you can delete the downloaded file; Lumen then takes about 2 GB. 6 GB of memory or more is best.
+1. Your phone needs Android 10 or newer, a 64-bit ARM processor (nearly every phone since 2017) and about 4.5 GB of free space while it installs: Android keeps the file several times until it is done. Afterwards you can delete the downloaded file; Lumen then takes about 2 GB. 6 GB of memory or more is best.
 2. Open the link above on the phone, and open the file when it has arrived.
 3. Android asks once whether your browser may install apps. Allow it, then tap **Install**. Play Protect may ask too, because Lumen does not come from the Play Store.
 4. The first look through a large library takes a while. It goes on while Lumen is open or the phone charges, and the newest photos can be found first.
