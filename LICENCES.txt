@@ -22,7 +22,7 @@ NAFNet: blur and grain. MIT
 DDColor (Alibaba): colours for grey photos. Apache 2.0
 
 Video editor
-Omnilingual ASR CTC 300M (Meta): captions. Apache 2.0
+Omnilingual ASR CTC 300M, version 2 (Meta): captions. Apache 2.0, changed: 4-bit weights, only the letters Lumen writes
 Silero VAD: where somebody speaks. MIT
 GTCRN: a voice without noise. MIT
 RIFE 4.25 lite: smooth slow motion. MIT
