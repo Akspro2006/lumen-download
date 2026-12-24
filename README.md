@@ -11,7 +11,7 @@ A gallery that understands your photos and keeps every one of them on your phone
 1. Your phone needs Android 10 or newer, a 64-bit ARM processor (nearly every phone since 2017) and about 5 GB of free space while it installs: Android keeps the file several times until it is done. Afterwards you can delete the downloaded file; Lumen then takes about 2 GB. 6 GB of memory or more is best.
 2. Open the link above on the phone, and open the file when it has arrived.
 3. Android asks once whether your browser may install apps. Allow it, then tap **Install**. Play Protect may ask too, because Lumen does not come from the Play Store.
-4. The first look through a large library takes a while. It is quickest on the charger.
+4. The first look through a large library takes a while. It goes on while Lumen is open or the phone charges, and the newest photos can be found first.
 
 A new version is installed over the old one; albums, names and settings stay. Lumen cannot look for new versions by itself, because it never goes online.
 
