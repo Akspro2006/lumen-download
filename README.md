@@ -6,12 +6,16 @@ A gallery that understands your photos and keeps every one of them on your phone
 
 **[Download Lumen.apk](https://github.com/Akspro2006/lumen-download/releases/latest/download/Lumen.apk)** · about 1.2 GB · [what it can do](https://lumenphotos.pages.dev)
 
+**[Download Lumen-Lite.apk](https://github.com/Akspro2006/lumen-download/releases/latest/download/Lumen-Lite.apk)** · about 1.0 GB · for older phones with a 32-bit Android. It can do the same, except searching with whole sentences.
+
+Not sure which one? Take Lumen. If Android says that it is not compatible with your phone, take Lumen Lite.
+
 ## Installing
 
-1. Your phone needs Android 10 or newer, a 64-bit ARM processor (nearly every phone since 2017) and about 4.5 GB of free space while it installs: Android keeps the file several times until it is done. Afterwards you can delete the downloaded file; Lumen then takes about 2 GB. 6 GB of memory or more is best.
+1. Your phone needs Android 10 or newer and about 4.5 GB of free space while it installs: Android keeps the file several times until it is done. Afterwards you can delete the downloaded file; Lumen then takes about 2 GB. 6 GB of memory or more is best for Lumen; Lumen Lite was tried on a phone with 4 GB.
 2. Open the link above on the phone, and open the file when it has arrived.
 3. Android asks once whether your browser may install apps. Allow it, then tap **Install**. Play Protect may ask too, because Lumen does not come from the Play Store.
-4. The first look through a large library takes a while. It goes on while Lumen is open or the phone charges, and the newest photos can be found first.
+4. Lumen takes a quick look at every photo first, so search works soon. Reading them thoroughly takes longer; it goes on with the screen off, and a notification says how far it is.
 
 A new version is installed over the old one; albums, names and settings stay. Lumen cannot look for new versions by itself, because it never goes online.
 
